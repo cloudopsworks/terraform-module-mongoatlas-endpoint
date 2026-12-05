@@ -1,4 +1,21 @@
-# Module configuration
-project_id: ""
-project_name: ""
-atlas_container_id: ""
+##
+# (c) 2021-2026
+#     Cloud Ops Works LLC - https://cloudops.works/
+#     Find us on:
+#       GitHub: https://github.com/cloudopsworks
+#       WebSite: https://cloudops.works
+#     Distributed Under Apache v2.0 License
+#
+
+## Module inputs
+# This file supplies the unit-specific values used by terragrunt.hcl.
+# Terragrunt injects is_hub, org, spoke_def and extra_tags separately.
+# Uncomment only the settings you need.
+# Keep Atlas credentials out of this file. The generated Atlas provider reads the AWS Secrets Manager configuration
+# from mongodb_atlas.secrets in global-inputs.yaml and uses the ambient AWS credentials to access it.
+# The optional project and atlas_container dependencies supply project_id and atlas_container_id respectively.
+#
+
+project_id: ""  # Project ID takes precedence over project_name; default: "".
+project_name: ""  # Look up the project by name when project_id is unset; default: "".
+atlas_container_id: ""  # Set the network container ID when the dependency is disabled.
